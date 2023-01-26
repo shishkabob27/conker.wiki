@@ -13,7 +13,7 @@ Other Linux distros are untested, as is attempting to compile via MSYS2.
 
 If you wish to use Docker, then follow the [guide](https://docs.docker.com/engine/install/ubuntu/) to installing Docker. Otherwise you can install the prerequisites natively.
 
-The most up-to-date source for the prerequisites is the [Dockerfile](https://github.com/mkst/conker/blob/master/Dockerfile) but at the time of the writing, the following 3 commands will install necessary tools and libraries:
+The most up-to-date source for the prerequisites is the [Dockerfile](https://github.com/shishkabob27/conker/blob/master/Dockerfile) but at the time of the writing, the following 3 commands will install necessary tools and libraries:
 
 ```sh
 sudo apt-get update
@@ -43,7 +43,7 @@ You can build the Docker image yourself via
 docker build . -t conker
 ```
 
-Or you can use the pre-built image `markstreet/conker:latest`
+Or you can use the pre-built image `shishkabob27/conker:latest`
 
 After cloning the repo, simply spin up the image, mounting the conker directory as `/conker`:
 
