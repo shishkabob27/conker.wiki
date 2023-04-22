@@ -70,10 +70,10 @@ We know that there is no C file associated with this function for two reasons:
 We need to modify the configuration - simply changing `"asm"` to `"c"`:
 
 ```yaml
-    - [0x40350, "c"]
-    - [0x40D90, "c"] # we changed this line
-    - [0x412C0, "asm"]
-    - [0x42D50, "c"]
+    - [0x40350, c, game_40350]
+    - [0x40D90, c, game_40D90] # we changed this line
+    - [0x412C0, asm]
+    - [0x42D50, c, game_42D50]
 ```
 
 Then when we run `make extract` again, it will tell us that it has created a C file for us:
